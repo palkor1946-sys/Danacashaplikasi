@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Dana Cash</string>
+    <string name="cd_brand_logo">Logo Dana Cash</string>
+    <string name="cd_copy_va">Salin kode Virtual Account</string>
+    <string name="cd_copy_amount">Salin jumlah total pembayaran</string>
+    <string name="cd_copy_id">Salin ID pengguna</string>
+    <string name="cd_copy_phone">Salin nomor HP</string>
+    <string name="cd_call_phone">Hubungi nomor HP</string>
+    <string name="cd_share_summary">Bagikan ringkasan tagihan</string>
+    <string name="cd_toggle_va_format">Ubah format tampilan kode Virtual Account</string>
+    <string name="cd_add_reminder">Tambah pengingat jatuh tempo ke kalender</string>
+    <string name="cd_toggle_theme">Ganti mode tampilan terang atau gelap</string>
+
+    <string name="nav_summary">Ringkasan</string>
+    <string name="nav_payment">Pelunasan</string>
+    <string name="nav_receipt">Bukti</string>
+
+    <string name="header_subtitle">Ringkasan Tagihan Resmi</string>
+    <string name="label_total_bill">Total Pelunasan</string>
+    <string name="label_due_date">Jatuh Tempo</string>
+    <string name="action_copy_va">Salin Kode VA</string>
+    <string name="action_pay_guide">Panduan Bayar</string>
+    <string name="action_copied_va">Kode VA disalin ke clipboard</string>
+    <string name="action_copied_amount">Jumlah pembayaran disalin</string>
+    <string name="action_copied_id">ID pengguna disalin</string>
+    <string name="action_copied_phone">Nomor HP disalin</string>
+    <string name="action_copied_summary">Ringkasan tagihan disalin</string>
+    <string name="action_share">Bagikan Ringkasan</string>
+    <string name="action_reminder">Pengingat</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+
+    <string name="section_va_title">Metode Pelunasan</string>
+    <string name="section_va_subtitle">Transfer ke Virtual Account Permata</string>
+    <string name="section_breakdown_title">Detail Tagihan</string>
+    <string name="section_user_title">Informasi Pengguna</string>
+    <string name="section_actions_title">Tindakan Cepat</string>
+    <string name="section_guide_title">Panduan Pelunasan Permata</string>
+    <string name="section_checklist_title">Daftar Periksa Sebelum Bayar</string>
+    <string name="section_receipt_title">Bukti &amp; Status Pembayaran</string>
+    <string name="section_timeline_title">Linimasa Tagihan</string>
+
+    <string name="status_waiting">Menunggu Pembayaran</string>
+    <string name="note_amount_verified">Rincian tagihan sesuai: Rp 580.000 (pencairan) + Rp 320.000 (biaya layanan &amp; administrasi) = Rp 900.000.</string>
+    <string name="note_security_reminder">Demi keamanan Anda, jangan pernah membagikan PIN, kata sandi mobile banking, atau kode OTP kepada siapa pun.</string>
+    <string name="calendar_event_title">Jatuh Tempo Dana Cash - 153007737792000</string>
+    <string name="calendar_event_desc">Pelunasan tagihan Dana Cash sebesar Rp 900.000 melalui Permata Virtual Account 7136201100000135 a.n. LINKQU PT MITRA TEKNOLOGI.</string>
+    <string name="share_chooser_title">Bagikan Ringkasan Tagihan</string>
+    <string name="no_calendar_app">Aplikasi kalender tidak ditemukan di perangkat ini</string>
+    <string name="no_dialer_app">Aplikasi telepon tidak ditemukan di perangkat ini</string>
+</resources>

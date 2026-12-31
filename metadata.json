@@ -1,0 +1,6 @@
+{
+  "name": "Dana Cash",
+  "description": "Ringkasan tagihan, kode Virtual Account Permata, panduan pelunasan, dan bukti pembayaran Dana Cash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
